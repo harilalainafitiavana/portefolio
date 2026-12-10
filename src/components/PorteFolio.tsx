@@ -2286,7 +2286,7 @@ const Portfolio = () => {
                         href="tel:+261336691909"
                         className="font-medium hover:underline text-sm sm:text-base block"
                       >
-                        033 66 919 09
+                        032 80 307 34
                       </a>
                     </div>
                   </div>
@@ -2374,7 +2374,7 @@ const Portfolio = () => {
                                 034 79 647 92 -
                               </p>
                               <p className="font-medium text-violet-500 text-sm sm:text-base">
-                                033 66 919 09
+                                032 80 307 34
                               </p>
                             </div>
                           </div>
