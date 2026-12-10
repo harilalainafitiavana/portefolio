@@ -32,7 +32,7 @@ import {
   FileText,
   Download,
 } from "lucide-react";
-import cv from "../../public/harilalaina_fitiavana_2026_CV.pdf";
+const cv = "/harilalaina_fitiavana_2026_CV.pdf";
 // Définir le type Project
 type ProjectType = {
   title: string;
@@ -164,6 +164,31 @@ const Portfolio = () => {
       link: "https://tubular-sprinkles-7cdfe0.netlify.app",
       github: "https://github.com/harilalainafitiavana/print.mg/tree/master",
       featured: false,
+    },
+    {
+        title: "Workspace Manager",
+        description:
+            "Conception et développement d'un ERP interne pour centraliser et optimiser la gestion des ressources humaines, des équipements et des opérations de l'entreprise.",
+        technologies: ["Django", "React", "Tailwind CSS", "PostgreSQL"],
+        category: "fullstack",
+        image:
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP1.png?raw=true",
+        gallery: [
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP10.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP11.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP12.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP13.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP2.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP3.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP4.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP5.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP6.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP7.png?raw=true",
+            "https://github.com/harilalainafitiavana/images-portefolio/blob/main/ERP9.png?raw=true",
+        ],
+        link: "#",
+        github: "#",
+        featured: false,
     },
     {
       title: "Plateforme éducative",
